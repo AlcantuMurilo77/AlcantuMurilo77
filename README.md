@@ -28,8 +28,12 @@ I write about software engineering and backend architecture on [my blog](https:/
 
 ### Featured Projects
 🔹 [**Microservice System**](https://github.com/AlcantuMurilo77/android_orquestrator_system) — Command-based architecture (Go API + C++ Server + Python Client)  
-🔹 [**Custom Shell (C)**](https://github.com/AlcantuMurilo77/simple_shell) — Lightweight Linux shell built from scratch  
+🔹 [**Custom Shell (C)**](https://github.com/AlcantuMurilo77/simple_shell) — Lightweight Linux shell built from scratch (C) 
+🔹 [**Automated movie data pipeline**](https://github.com/AlcantuMurilo77/movies-importer) — Django, Celery, Redis, PostgreSQL, Selenium, and Docker
 🔹 [**Full Python API**](https://github.com/AlcantuMurilo77/luestilo-project) — SQLAlchemy, Docker, TDD, PostgreSQL
+
+
+---
 
 ---
 
