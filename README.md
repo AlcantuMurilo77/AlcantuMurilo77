@@ -58,7 +58,8 @@ I write about software engineering and backend architecture on [my blog](https:/
 
 🔹 [**Full Python API**](https://github.com/AlcantuMurilo77/luestilo-project) — SQLAlchemy, Docker, TDD, and PostgreSQL.
 
-🔹 [**Tic - Real-time Multiplayer Game**](https://github.com/AlcantuMurilo77/tic) — Multiplayer Tic-Tac-Toe built with Go, WebSockets, and MongoDB. Features real-time communication, concurrent match handling, game state management, and rematch orchestration.
+🔹 [**Tic (Go)**](https://github.com/AlcantuMurilo77/tic) — Real-time multiplayer game using WebSockets and MongoDB.
+
 ---
 
 **Let's connect:**
